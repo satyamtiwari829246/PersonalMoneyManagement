@@ -1,6 +1,13 @@
+<<<<<<< HEAD
 
 package database;
 import java.sql.Connection;
+=======
+  
+        package database;
+
+import java.sql.Connection;//databse package
+>>>>>>> 9edfe57526909f1ce0182fc7a10f746c1ccd80e1
 import java.sql.DriverManager;
 public class DBConnection {
 
