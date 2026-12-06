@@ -284,9 +284,9 @@ public class Login extends JFrame {
 
         card.add(passwordField);
 
-        // =====================================
+
         // FORGOT PASSWORD
-        // =====================================
+
 
         JLabel forgotPassword =
                 new JLabel(

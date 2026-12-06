@@ -58,7 +58,7 @@ public class ExpenseHistory extends JFrame {
         );
 
 
-        // ================= TABLE =================
+        // ==== TABLE =================
 
         model = new DefaultTableModel();
 

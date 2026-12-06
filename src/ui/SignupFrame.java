@@ -32,9 +32,9 @@ public class SignupFrame extends JFrame {
         JPanel mainPanel = new JPanel(new BorderLayout());
         mainPanel.setBackground(BACKGROUND);
 
-        // =========================
+
         // LEFT SIDE - BRANDING
-        // =========================
+
 
         JPanel leftPanel = new JPanel();
         leftPanel.setPreferredSize(new Dimension(400, 600));
@@ -87,9 +87,9 @@ public class SignupFrame extends JFrame {
         leftPanel.add(Box.createVerticalStrut(20));
         leftPanel.add(description);
 
-        // =========================
+
         // RIGHT SIDE
-        // =========================
+
 
         JPanel rightPanel = new JPanel(new GridBagLayout());
         rightPanel.setBackground(BACKGROUND);
@@ -136,9 +136,9 @@ public class SignupFrame extends JFrame {
 
         card.add(Box.createVerticalStrut(25));
 
-        // =========================
-        // NAME
-        // =========================
+
+        // name section
+
 
         JLabel nameLabel = createLabel("Full Name");
 
@@ -152,10 +152,8 @@ public class SignupFrame extends JFrame {
 
         card.add(Box.createVerticalStrut(15));
 
-        // =========================
-        // EMAIL
-        // =========================
 
+       // email section
         JLabel emailLabel = createLabel("Email Address");
 
         emailField = createTextField(
@@ -168,9 +166,9 @@ public class SignupFrame extends JFrame {
 
         card.add(Box.createVerticalStrut(15));
 
-        // =========================
+
         // PASSWORD
-        // =========================
+
 
         JLabel passwordLabel = createLabel("Password");
 
@@ -187,9 +185,9 @@ public class SignupFrame extends JFrame {
 
         card.add(Box.createVerticalStrut(15));
 
-        // =========================
+
         // CONFIRM PASSWORD
-        // =========================
+
 
         JLabel confirmLabel =
                 createLabel("Confirm Password");
@@ -208,9 +206,9 @@ public class SignupFrame extends JFrame {
 
         card.add(Box.createVerticalStrut(25));
 
-        // =========================
+
         // SIGNUP BUTTON
-        // =========================
+
 
         ModernButton signupButton =
                 new ModernButton(
@@ -233,9 +231,9 @@ public class SignupFrame extends JFrame {
 
         card.add(Box.createVerticalStrut(18));
 
-        // =========================
+
         // LOGIN TEXT
-        // =========================
+
 
         JPanel loginPanel =
                 new JPanel();
@@ -277,9 +275,9 @@ public class SignupFrame extends JFrame {
         setVisible(true);
     }
 
-    // ==========================================
+
     // CREATE LABEL
-    // ==========================================
+
 
     private JLabel createLabel(String text) {
 
@@ -298,9 +296,9 @@ public class SignupFrame extends JFrame {
         return label;
     }
 
-    // ==========================================
+
     // TEXT FIELD
-    // ==========================================
+
 
     private JTextField createTextField(
             String placeholder
@@ -340,9 +338,9 @@ public class SignupFrame extends JFrame {
         return field;
     }
 
-    // ==========================================
+
     // PASSWORD FIELD
-    // ==========================================
+
 
     private void stylePasswordField(
             JPasswordField field,
@@ -378,9 +376,9 @@ public class SignupFrame extends JFrame {
         );
     }
 
-    // ==========================================
+
     // SIGNUP FUNCTION
-    // ==========================================
+
 
     private void signup() {
 
@@ -442,9 +440,9 @@ public class SignupFrame extends JFrame {
         );
     }
 
-    // ==========================================
+
     // MESSAGE
-    // ==========================================
+
 
     private void showMessage(
             String message
@@ -458,9 +456,9 @@ public class SignupFrame extends JFrame {
         );
     }
 
-    // ==========================================
+
     // MAIN
-    // ==========================================
+
 
     public static void main(String[] args) {
 
@@ -469,9 +467,9 @@ public class SignupFrame extends JFrame {
         );
     }
 
-    // ==========================================
+
     // ROUNDED PANEL
-    // ==========================================
+
 
     static class RoundedPanel
             extends JPanel {
@@ -520,9 +518,9 @@ public class SignupFrame extends JFrame {
         }
     }
 
-    // ==========================================
+
     // MODERN BUTTON
-    // ==========================================
+
 
     static class ModernButton
             extends JButton {

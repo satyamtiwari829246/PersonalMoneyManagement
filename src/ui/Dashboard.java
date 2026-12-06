@@ -413,7 +413,8 @@ public class Dashboard extends JFrame {
     }
 
 
-    // ================= MAIN =================
+    // main
+
 
     public static void main(String[] args) {
 

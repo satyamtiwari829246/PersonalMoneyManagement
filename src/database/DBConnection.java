@@ -1,9 +1,7 @@
 
-        package database;
-
+package database;
 import java.sql.Connection;
 import java.sql.DriverManager;
-
 public class DBConnection {
 
     static String url =
