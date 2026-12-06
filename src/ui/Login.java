@@ -305,14 +305,12 @@ public class Login extends JFrame {
 
         card.add(passwordField);
 
-<<<<<<< HEAD
+
 
         // FORGOT PASSWORD
 
 
-=======
-        // forgot passward
->>>>>>> 9edfe57526909f1ce0182fc7a10f746c1ccd80e1
+
         JLabel forgotPassword =
                 new JLabel(
                         "Forgot Password?"

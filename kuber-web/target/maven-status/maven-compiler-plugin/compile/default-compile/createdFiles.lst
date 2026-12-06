@@ -1,1 +1,5 @@
+com\kuber\RegisterServlet.class
+com\kuber\LoginServlet.class
+com\kuber\DatabaseTestServlet.class
+com\kuber\LogoutServlet.class
 com\kuber\HelloServlet.class

@@ -2,7 +2,6 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/PersonalMoneyManagement.iml" filepath="$PROJECT_DIR$/PersonalMoneyManagement.iml" />
       <module fileurl="file://$PROJECT_DIR$/kuber-web/kuber-web.iml" filepath="$PROJECT_DIR$/kuber-web/kuber-web.iml" />
     </modules>
   </component>
