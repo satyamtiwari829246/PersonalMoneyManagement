@@ -1,5 +1,13 @@
-com\kuber\RegisterServlet.class
-com\kuber\LoginServlet.class
 com\kuber\DatabaseTestServlet.class
 com\kuber\LogoutServlet.class
 com\kuber\HelloServlet.class
+dao\BudgetDAO.class
+servlet\TransactionHistoryServlet.class
+servlet\DeleteTransactionServlet.class
+dao\TransactionDAO.class
+servlet\AddTransactionServlet.class
+com\kuber\LoginServlet.class
+model\Budget.class
+servlet\EditTransactionServlet.class
+model\Transaction.class
+com\kuber\RegisterServlet.class
