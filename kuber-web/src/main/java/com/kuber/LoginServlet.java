@@ -66,9 +66,8 @@ public class LoginServlet extends HttpServlet {
 
             // Redirect after successful login
             response.sendRedirect(
-                    request.getContextPath() + "/dashboard.jsp"
+                    request.getContextPath() + "/dashboard"
             );
-
         } else {
 
             showMessage(request, response,

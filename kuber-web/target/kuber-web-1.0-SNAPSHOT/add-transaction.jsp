@@ -134,7 +134,10 @@
         }
     %>
 
-    <a class="back" href="dashboard.jsp">Back to Dashboard</a>
+    <a class="back"
+       href="${pageContext.request.contextPath}/dashboard">
+       Back to Dashboard
+    </a>
 </div>
 
 </body>
