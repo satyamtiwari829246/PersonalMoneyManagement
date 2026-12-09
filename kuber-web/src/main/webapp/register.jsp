@@ -163,7 +163,12 @@
         Already have an account?
         <a href="login.jsp">Login</a>
     </div>
-
+ <p>
+     Want to register as Admin?
+     <a href="${pageContext.request.contextPath}/admin-register">
+         Admin Registration
+     </a>
+ </p>
 </div>
 
 </body>

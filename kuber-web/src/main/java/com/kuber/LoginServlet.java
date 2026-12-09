@@ -48,7 +48,7 @@ public class LoginServlet extends HttpServlet {
 
         userDAO dao = new userDAO();
 
-        // Verify email and password using existing DAO
+        // Verify login credentials
         boolean valid = dao.loginuser(email, password);
 
         if (valid) {
@@ -56,7 +56,7 @@ public class LoginServlet extends HttpServlet {
             int userId = dao.getUserId(email, password);
             String role = dao.getUserRole(email, password);
 
-            // Create user session
+            // Create session
             HttpSession session = request.getSession(true);
             request.changeSessionId();
 
@@ -64,10 +64,21 @@ public class LoginServlet extends HttpServlet {
             session.setAttribute("email", email);
             session.setAttribute("role", role);
 
-            // Redirect after successful login
-            response.sendRedirect(
-                    request.getContextPath() + "/dashboard"
-            );
+            // Role-based dashboard redirection
+            if ("Admin".equalsIgnoreCase(
+                    role == null ? "" : role.trim())) {
+
+                response.sendRedirect(
+                        request.getContextPath() + "/admin-dashboard"
+                );
+
+            } else {
+
+                response.sendRedirect(
+                        request.getContextPath() + "/dashboard"
+                );
+            }
+
         } else {
 
             showMessage(request, response,
