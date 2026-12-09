@@ -93,7 +93,7 @@ PersonalMoneyManagement/
 
 | Name | Email | Role |
 |---|---|---|
-| Satyam Kumar | — | Project Developer |
+| Satyam Kumar | satyam.25scse1180984@galgotiasuniversity.ac.in | Project Developer |
 | Ritikesh Kumar Das | ritikesh.25scse1330076@galgotiasuniversity.ac.in | Contributor |
 
 ## Repository
